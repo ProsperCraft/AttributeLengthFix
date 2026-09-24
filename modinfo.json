@@ -1,0 +1,6 @@
+{
+ "type":"code", "modid":"prosperattributelengthfix", "name":"Attribute Length Fix",
+ "authors":["ProsperCraft"], "version":"1.0.0", "side":"client",
+ "description":"Corrects signed byte-array attribute length decoding in Vintage Story 1.22.7.",
+ "dependencies":{"game":"1.22.7"}
+}
