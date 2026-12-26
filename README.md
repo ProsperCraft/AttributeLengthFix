@@ -12,3 +12,5 @@ This mod patches only ByteArrayAttribute.FromBytes to read the unsigned length a
 Install the ZIP in client Mods and restart. Activation is logged as `[Attribute Length Fix] 1.0.0 active`. No server installation is required for this client reader correction. Live multiplayer validation remains necessary.
 
 Build with .NET 10 and VINTAGE_STORY pointing to the installed game. Run `dotnet run --project tests/Tests.csproj -c Release`. Tests reproduce the original exception, exercise real Harmony interception, native writer/reader round trips, nested trees, following-field alignment, truncated data, and patch removal.
+
+**For the Vintage Story developers** — Anego Studios and the original game authors may [reuse any of our own code in the game](UPSTREAM-PERMISSION.md), including in commercial releases.
